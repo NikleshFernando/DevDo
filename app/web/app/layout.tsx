@@ -22,9 +22,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${poppins.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <Sidebar/>
-        {children}
+      <body className="min-h-full flex flex-col ">
+        <div className="flex flex-row flex-1">
+          <div className="flex min-w-screen items-center flex-1">
+            <Sidebar/>
+          </div>
+          <main className="flex-1">
+            {children}
+          </main>
+        </div>
       </body>
     </html>
   );
