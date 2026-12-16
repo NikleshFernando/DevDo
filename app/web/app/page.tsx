@@ -1,6 +1,6 @@
 const Home = () => {
   return (
-    <div className="grid">
+    <div className="flex flex-row">
       <h1 className="text-7xl">Daily Overview</h1>
     </div>
   )
